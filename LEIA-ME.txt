@@ -1,0 +1,29 @@
+PROMPT MASTER STUDIO — VERSÃO 1.0
+Central interna de projetos e modelos
+
+INSTALAÇÃO
+1. Extraia o ZIP. O site inteiro está em index.html (sem dependências externas).
+2. No computador, abra index.html num navegador moderno. O armazenamento em arquivos locais depende do navegador; para uso regular, prefira hospedagem HTTPS com acesso restrito.
+3. No iPhone, o app Arquivos pode apenas mostrar a prévia do HTML. Publique o index.html e abra o endereço HTTPS no Safari para utilizar a ferramenta.
+4. Para publicação, crie um repositório NOVO, separado dos sites de clientes, e envie apenas index.html. Use hospedagem estática compatível com uso comercial.
+5. Para manter o site restrito, configure autenticação real no serviço de hospedagem, por exemplo Cloudflare Access, e teste o acesso em aba anônima antes de usar dados de clientes. GitHub Pages comum não torna o site privado apenas por usar um repositório privado. Esta versão NÃO implementa login no próprio aplicativo.
+
+USO
+- Escolha um modelo e um tipo de negócio.
+- Preencha briefing, contatos, serviços, valores, cores e instruções.
+- Anexe até 10 imagens (PNG/JPG/WebP; até 15 MB por arquivo de entrada). Indique a finalidade de cada foto. As imagens são redimensionadas para até 1600 px.
+- Gere o prompt, revise e copie. Ou exporte o Kit ZIP com texto, briefing, fotos e código-base quando houver.
+- Envie o prompt e os arquivos de referência à ferramenta de IA escolhida. O Studio gera o texto por regras locais; não envia dados a IA, não interpreta imagens, não constrói nem publica automaticamente os sites.
+- Salve projetos, crie modelos personalizados, duplique modelos e adicione nichos conforme necessário.
+
+BIBLIOTECA
+15 modelos iniciais e 29 tipos de negócio. Os modelos partem dos projetos conhecidos, incluindo referências de propostas e modelos derivados, e não são uma recuperação integral de todo o histórico de código. O modelo White Label contém a base anterior de homologação; FK Gestão contém o patch visual 1.5 (não é um sistema completo independente). Os demais modelos são especificações de prompt e, quando disponível, link do projeto original. Não execute SQL do White Label no banco de um cliente já existente. Leia as instruções de cada base.
+
+PRIVACIDADE E BACKUP
+- Projetos e imagens ficam no IndexedDB do navegador, sem servidor, sem sincronização e sem enviar dados para terceiros. Não use credenciais, chaves secretas ou dados sensíveis de clientes.
+- O armazenamento local pode ser apagado pelo usuário, navegador ou sistema. Exporte backups JSON regularmente em Configurações. A importação substitui o workspace atual. Os backups e kits podem conter informações do cliente: proteja-os.
+- Em modo temporário, os dados existem apenas na sessão; exporte backup antes de fechar.
+- Não inclua backups de clientes em repositório público.
+
+VALIDAÇÃO
+Sintaxe JavaScript conferida. Teste em Chromium com conteúdo HTML carregado em memória: criação de prompt, upload de referência, tipo personalizado, modelos, busca, projeto na sessão, kit ZIP (CRC validado), layout mobile. O ambiente não permitiu validar IndexedDB persistente, publicação HTTPS e Safari real. Confirme após publicar.
